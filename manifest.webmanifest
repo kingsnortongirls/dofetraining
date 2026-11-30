@@ -1,0 +1,17 @@
+{
+  "name": "KNGS Bronze DofE Training Hub",
+  "short_name": "KNGS DofE",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f0f5f4",
+  "theme_color": "#002b49",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
